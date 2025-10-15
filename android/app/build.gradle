@@ -1,0 +1,28 @@
+android {
+    compileSdkVersion 33
+
+    defaultConfig {
+        applicationId "com.example.gameproductionapp" // must match manifest package
+        minSdkVersion 21
+        targetSdkVersion 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        // enable core library desugaring for newer Java APIs on older devices
+        coreLibraryDesugaringEnabled true
+    }
+
+    // If you're using kotlinOptions, keep it as-is
+    // kotlinOptions { jvmTarget = "1.8" }
+}
+
+dependencies {
+    // ...existing dependencies...
+
+    // Add this line to provide the desugaring library
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.3'
+}

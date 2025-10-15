@@ -1,0 +1,28 @@
+name: gameproductionapp
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  intl_phone_field: ^3.2.0
+  qr_code_scanner: ^1.0.1
+  characters: 1.4.0
+  material_color_utilities: ^0.11.1
+  meta: ^1.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/shangchi.jpg
+    - assets/images/batman.jpg
+    - assets/images/avengers.jpg
+    - assets/images/guardians.jpg
